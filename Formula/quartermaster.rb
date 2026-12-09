@@ -1,8 +1,8 @@
 class Quartermaster < Formula
   desc "How much quota is left in every Claude Code, Codex and opencode profile"
   homepage "https://github.com/legiosai/quartermaster"
-  url "https://github.com/legiosai/quartermaster/archive/refs/tags/v0.1.30.tar.gz"
-  sha256 "a67d6bdb11cb893c10d1ec515ec9c92b09369bda7cdf928ad5776dfc0768a267"
+  url "https://github.com/legiosai/quartermaster/archive/refs/tags/v0.1.31.tar.gz"
+  sha256 "b4bbc8da5d020536f338a74892abbfa7114402816b0066476f181390081c40dc"
   license "MIT"
   head "https://github.com/legiosai/quartermaster.git", branch: "main"
 
